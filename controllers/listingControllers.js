@@ -31,7 +31,7 @@ const SingleListing = async (req, res, next) => {
 
   // const reviewsId = listing.reviews.map((o) => o._id);
   // const reviewsOwn = await Review.find().populate("owner");
-  console.log(listing);
+  // console.log(listing);
   if (!listing) {
     next(new ExpressError(403, "Listing not found !"));
   }
